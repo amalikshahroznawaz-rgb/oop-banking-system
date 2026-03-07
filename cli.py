@@ -1,5 +1,5 @@
 from src.models import SavingsAccount, CurrentAccount
-from src.bank import Bank
+from src.services import Bank
 
 def main():
     bank = Bank()

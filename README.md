@@ -12,3 +12,7 @@ python cli.py
 
 ## Running the Tests
 python -m unittest tests/test_banking.py
+## Assumptions Made
+* Accounts are uniquely identified by a string ID.
+* Overdraft limits for Current Accounts are represented as positive numbers but treated as the negative floor for the balance.
+* Transfers are completely atomic; if the receiving account rejects the deposit, the sender's withdrawal is reversed.
