@@ -1,5 +1,5 @@
 from typing import Dict
-from .models import Account
+from src.models import Account
 
 class Bank:
     def __init__(self):
